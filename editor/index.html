@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Reels editor handover · Storyboards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#006EFF;--lblue:#5EB6FF;--ink:#F2F6FF;--bg:#05060A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Hanken Grotesk',sans-serif;font-size:17px;line-height:1.5}
+header{padding:64px 6vw 36px;background:radial-gradient(1200px 500px at 20% -10%,rgba(0,110,255,.28),transparent 60%),var(--bg)}
+h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(38px,5.4vw,74px);line-height:1.04;letter-spacing:-.01em}
+h1 span{color:var(--lblue)}
+.sub{margin-top:16px;font-size:19px;color:#B9C6DE;max-width:900px}
+.tabs{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.tabs a{padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;background:#101623;border:1px solid #223;color:#C9D6EE}
+.tabs a.on{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 30px rgba(0,110,255,.35)}
+.stats{margin-top:24px;display:flex;gap:14px;flex-wrap:wrap}
+.chip{background:#0C1220;border:1px solid #1B2740;border-radius:14px;padding:14px 20px;font-weight:700;font-size:17px}
+.chip b{color:var(--lblue);font-size:23px;display:block}
+main{padding:24px 6vw 90px}
+.row{display:grid;grid-template-columns:170px 230px 1fr 270px 290px;gap:24px;align-items:start;padding:26px 0;border-bottom:1px solid #131B2C}
+.num .n{font-family:Fraunces,serif;font-size:40px;font-weight:700;color:var(--lblue);display:block;line-height:1}
+.num .tc{font-size:15px;color:#8FA3C4;font-weight:600;white-space:nowrap;display:block;margin-top:4px}
+.pill{display:inline-block;margin-top:8px;margin-right:6px;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.pill.have{background:#0C2A18;border:1px solid #1E6B3C;color:#5CE49A}
+.pill.cam{background:#2A1B0C;border:1px solid #6B4A1E;color:#F0B45C}
+.pill.ready{background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF}
+.th img{width:100%;border-radius:12px;display:block;box-shadow:0 10px 34px rgba(0,0,0,.5)}
+.meta h3{font-family:Fraunces,serif;font-size:24px;font-weight:600;margin-bottom:12px}
+.vo{background:#0A101C;border-left:3px solid var(--blue);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.vo.none{border-left-color:#2A3550;background:#080C14}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-bottom:8px}
+.tag.speak{color:var(--lblue)}
+.tag.silent{color:#6E82A6}
+.ln{font-family:Fraunces,serif;font-size:20px;line-height:1.45;color:#FFFFFF;margin:4px 0}
+.ln.muted{font-family:'Hanken Grotesk',sans-serif;font-size:16px;color:#8FA3C4}
+.note{color:#AFBDD6;font-size:16px}
+.dl{display:flex;flex-direction:column;gap:10px}
+.btn{display:block;text-align:center;padding:12px 14px;border-radius:11px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.btn:hover{background:#0055c8}
+footer{padding:40px 6vw;color:#6E82A6;font-size:15px}
+@media(max-width:1100px){.row{grid-template-columns:1fr;gap:14px}}
+
+.ln.ask{color:#5EB6FF;font-weight:700;background:rgba(94,182,255,.10);border-radius:6px;padding:5px 10px;margin-left:-10px}
+.cov{display:inline-block;margin:2px 0 10px;padding:8px 14px;border-radius:9px;background:#0C2A18;border:1px solid #1E6B3C;color:#5CE49A;font-size:14px;font-weight:700}
+.legend{margin-top:22px;padding:16px 20px;background:#0A101C;border:1px solid #1B2740;border-radius:14px;max-width:940px;font-size:16px;color:#B9C6DE}
+.legend b{color:#5EB6FF}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:#5EB6FF;vertical-align:-2px;margin-right:6px}
+
+.th video{width:100%;border-radius:12px;display:block;box-shadow:0 10px 34px rgba(0,0,0,.5);background:#000}
+.num .tc2{font-size:13px;color:#6E82A6;font-weight:600;display:block;margin-top:2px}
+.tops{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.dlt{padding:11px 16px;border-radius:11px;background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF;text-decoration:none;font-weight:700;font-size:15px}
+.btn.alt{background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF}
+.cm label{display:block;font-weight:700;font-size:15px;color:#C9D6EE;margin-bottom:8px}
+.cm select{width:100%;margin-bottom:8px;padding:10px 12px;border-radius:10px;border:1px solid #223;background:#101623;color:#C9D6EE;font:600 15px 'Hanken Grotesk',sans-serif}
+.cm textarea{width:100%;min-height:170px;resize:vertical;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(6,18,43,.7);color:#F2F6FF;font:400 17px/1.5 'Hanken Grotesk',sans-serif;padding:14px}
+.cm textarea:focus{outline:none;border-color:#006EFF;box-shadow:0 0 0 3px rgba(0,110,255,.25)}
+.saved{min-height:20px;font-size:13px;color:#5CE49A;margin-top:6px}
+.send{appearance:none;border:0;cursor:pointer;padding:14px 24px;border-radius:12px;background:var(--blue);color:#fff;font:700 17px 'Hanken Grotesk',sans-serif;box-shadow:0 8px 30px rgba(0,110,255,.35)}
+.row.hub{grid-template-columns:170px 230px 1fr 320px}
+@media(max-width:1100px){.row,.row.hub{grid-template-columns:1fr;gap:14px}.th video{max-width:360px}}
+</style></head><body>
+<header>
+<h1>Reels editor handover <span>Storyboards + every beat</span></h1>
+<p class="sub">The Particles original and the six Bar-Ilan reels, each cut into its beats. Every beat is real video at the quality of the delivered file, with exact timing, the on-screen words, and a download for every material. No stills anywhere.</p>
+<div class="tabs"><a href="./" class="on">All storyboards</a><a href="particles.html">Particles</a><a href="reel-01.html">Reel 01</a><a href="reel-02.html">Reel 02</a><a href="reel-03.html">Reel 03</a><a href="reel-04.html">Reel 04</a><a href="reel-05.html">Reel 05</a><a href="reel-06.html">Reel 06</a></div>
+<div class="legend"><p><b>Comment on any beat.</b> Open a storyboard, type in the box next to a beat, then press Send my comments. It opens Gmail with every note from every storyboard, addressed to Omri.</p><p style="margin-top:10px"><button class="send" onclick="sendAll()">Send my comments</button></p></div>
+<div class="stats"><div class="chip"><b>7</b>storyboards</div><div class="chip"><b>49</b>beats, all playing video</div><div class="chip"><b>207</b>downloads</div><div class="chip"><b>0</b>stills</div></div>
+</header>
+<main>
+<div class="row hub">
+ <div class="num"><span class="n">Particles</span><span class="tc">0:19.33 &middot; 11 beats</span></div>
+ <div class="th"><video src="m/p/Particles-9x16-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Particles original</h3><p class="note">Blueprint v21 Particles, the original reel, cut into its 11 beats. Every beat plays here as real video cut from the master at 30 frames a second, in 9:16, 4:5 and 1:1. Timecodes are frame exact and identical in all three sizes.</p></div>
+ <div class="dl"><a class="btn" href="particles.html">Open the storyboard</a><a class="btn alt" href="https://gitteromri-ux.github.io/lla-blueprint-banners-nov/blueprint-v21/LLA-Blueprint-v21-9x16-Particels.mp4" download>&#8595;&nbsp;Final film MP4 · 9:16</a><a class="btn alt" href="https://gitteromri-ux.github.io/lla-blueprint-banners-nov/blueprint-v21/LLA-Blueprint-v21-4x5-Particels.mp4" download>&#8595;&nbsp;Final film MP4 · 4:5</a><a class="btn alt" href="https://gitteromri-ux.github.io/lla-blueprint-banners-nov/blueprint-v21/LLA-Blueprint-v21-1x1-Particels.mp4" download>&#8595;&nbsp;Final film MP4 · 1:1</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 01</span><span class="tc">0:25.00 &middot; 6 beats</span></div>
+ <div class="th"><video src="m/r/Reel-01-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 01 · Become a longevity advisor</h3><p class="note">Final v8, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-01.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-01-Become-a-longevity-advisor-v8-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v8</a><a class="btn alt" href="m/r/Reel-01-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-01-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 02</span><span class="tc">0:25.00 &middot; 6 beats</span></div>
+ <div class="th"><video src="m/r/Reel-02-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 02 · Built like an academic program</h3><p class="note">Final v3, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-02.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-02-Built-like-an-academic-program-v3-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v3</a><a class="btn alt" href="m/r/Reel-02-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-02-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 03</span><span class="tc">0:25.00 &middot; 9 beats</span></div>
+ <div class="th"><video src="m/r/Reel-03-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 03 · Six courses, one sequence</h3><p class="note">Final v3, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-03.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-03-Six-courses-v3-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v3</a><a class="btn alt" href="m/r/Reel-03-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-03-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 04</span><span class="tc">0:25.00 &middot; 7 beats</span></div>
+ <div class="th"><video src="m/r/Reel-04-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 04 · From evidence to practice</h3><p class="note">Final v7, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-04.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-04-From-evidence-to-practice-v7-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v7</a><a class="btn alt" href="m/r/Reel-04-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-04-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 05</span><span class="tc">0:25.00 &middot; 5 beats</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 05 · Prof. Nadav Davidovitch</h3><p class="note">Final v3, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-05.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-05-Prof-Nadav-Davidovitch-v3-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v3</a><a class="btn alt" href="m/r/Reel-05-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-05-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+<div class="row hub">
+ <div class="num"><span class="n">Reel 06</span><span class="tc">0:25.00 &middot; 5 beats</span></div>
+ <div class="th"><video src="m/r/Reel-06-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Reel 06 · Dr. Ariel Pollock Star</h3><p class="note">Final v3, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p></div>
+ <div class="dl"><a class="btn" href="reel-06.html">Open the storyboard</a><a class="btn alt" href="../reels/media/LLA-BarIlan-Reel-06-Dr-Ariel-Pollock-Star-v3-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v3</a><a class="btn alt" href="m/r/Reel-06-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="btn alt" href="m/reel-06-EDL.csv" download>&#8595;&nbsp;EDL CSV</a></div>
+</div>
+</main>
+<footer>Longevity Life Academy · editor handover · Gita Agency</footer>
+<script>
+const TO='gitter.omri@gita-agency.com',K='ehc:';
+document.querySelectorAll('.cm textarea').forEach(t=>{const key=K+t.dataset.p+':'+t.dataset.n,sel=document.getElementById('f'+(+t.dataset.n)),sv=document.getElementById('v'+(+t.dataset.n));
+ try{const o=JSON.parse(localStorage.getItem(key)||'null');if(o){t.value=o.text||'';if(sel&&o.who)sel.value=o.who;}}catch(e){}
+ const save=()=>{try{if(t.value.trim())localStorage.setItem(key,JSON.stringify({p:t.dataset.p,n:t.dataset.n,tc:t.dataset.tc,t:t.dataset.t,who:sel?sel.value:'',text:t.value}));else localStorage.removeItem(key);sv.textContent=t.value.trim()?'Saved':'';}catch(e){sv.textContent='Could not save in this browser';}};
+ t.addEventListener('input',save);if(sel)sel.addEventListener('change',save);});
+function sendAll(){const a=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.indexOf(K)===0){try{const o=JSON.parse(localStorage.getItem(k));if(o&&o.text&&o.text.trim())a.push(o);}catch(e){}}}
+ if(!a.length){alert('No comments yet. Type into a box next to a beat first.');return;}
+ a.sort((x,y)=>(x.p+x.n).localeCompare(y.p+y.n));
+ const body=a.map(o=>o.p+', beat '+o.n+', '+o.tc+', '+o.t+' ['+o.who+']:\n'+o.text.trim()).join('\n\n')+'\n\n'+location.href;
+ navigator.clipboard&&navigator.clipboard.writeText(body).catch(()=>{});
+ location.href='mailto:'+TO+'?subject='+encodeURIComponent('Reels storyboards, my comments')+'&body='+encodeURIComponent(body);}
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{});}else v.pause();}),{threshold:.35});document.querySelectorAll('.th video').forEach(v=>io.observe(v));}
+</script>
+</body></html>

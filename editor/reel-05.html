@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Reel 05 · Storyboard + beats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#006EFF;--lblue:#5EB6FF;--ink:#F2F6FF;--bg:#05060A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Hanken Grotesk',sans-serif;font-size:17px;line-height:1.5}
+header{padding:64px 6vw 36px;background:radial-gradient(1200px 500px at 20% -10%,rgba(0,110,255,.28),transparent 60%),var(--bg)}
+h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(38px,5.4vw,74px);line-height:1.04;letter-spacing:-.01em}
+h1 span{color:var(--lblue)}
+.sub{margin-top:16px;font-size:19px;color:#B9C6DE;max-width:900px}
+.tabs{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.tabs a{padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;background:#101623;border:1px solid #223;color:#C9D6EE}
+.tabs a.on{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 30px rgba(0,110,255,.35)}
+.stats{margin-top:24px;display:flex;gap:14px;flex-wrap:wrap}
+.chip{background:#0C1220;border:1px solid #1B2740;border-radius:14px;padding:14px 20px;font-weight:700;font-size:17px}
+.chip b{color:var(--lblue);font-size:23px;display:block}
+main{padding:24px 6vw 90px}
+.row{display:grid;grid-template-columns:170px 230px 1fr 270px 290px;gap:24px;align-items:start;padding:26px 0;border-bottom:1px solid #131B2C}
+.num .n{font-family:Fraunces,serif;font-size:40px;font-weight:700;color:var(--lblue);display:block;line-height:1}
+.num .tc{font-size:15px;color:#8FA3C4;font-weight:600;white-space:nowrap;display:block;margin-top:4px}
+.pill{display:inline-block;margin-top:8px;margin-right:6px;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.pill.have{background:#0C2A18;border:1px solid #1E6B3C;color:#5CE49A}
+.pill.cam{background:#2A1B0C;border:1px solid #6B4A1E;color:#F0B45C}
+.pill.ready{background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF}
+.th img{width:100%;border-radius:12px;display:block;box-shadow:0 10px 34px rgba(0,0,0,.5)}
+.meta h3{font-family:Fraunces,serif;font-size:24px;font-weight:600;margin-bottom:12px}
+.vo{background:#0A101C;border-left:3px solid var(--blue);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.vo.none{border-left-color:#2A3550;background:#080C14}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-bottom:8px}
+.tag.speak{color:var(--lblue)}
+.tag.silent{color:#6E82A6}
+.ln{font-family:Fraunces,serif;font-size:20px;line-height:1.45;color:#FFFFFF;margin:4px 0}
+.ln.muted{font-family:'Hanken Grotesk',sans-serif;font-size:16px;color:#8FA3C4}
+.note{color:#AFBDD6;font-size:16px}
+.dl{display:flex;flex-direction:column;gap:10px}
+.btn{display:block;text-align:center;padding:12px 14px;border-radius:11px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.btn:hover{background:#0055c8}
+footer{padding:40px 6vw;color:#6E82A6;font-size:15px}
+@media(max-width:1100px){.row{grid-template-columns:1fr;gap:14px}}
+
+.ln.ask{color:#5EB6FF;font-weight:700;background:rgba(94,182,255,.10);border-radius:6px;padding:5px 10px;margin-left:-10px}
+.cov{display:inline-block;margin:2px 0 10px;padding:8px 14px;border-radius:9px;background:#0C2A18;border:1px solid #1E6B3C;color:#5CE49A;font-size:14px;font-weight:700}
+.legend{margin-top:22px;padding:16px 20px;background:#0A101C;border:1px solid #1B2740;border-radius:14px;max-width:940px;font-size:16px;color:#B9C6DE}
+.legend b{color:#5EB6FF}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;background:#5EB6FF;vertical-align:-2px;margin-right:6px}
+
+.th video{width:100%;border-radius:12px;display:block;box-shadow:0 10px 34px rgba(0,0,0,.5);background:#000}
+.num .tc2{font-size:13px;color:#6E82A6;font-weight:600;display:block;margin-top:2px}
+.tops{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.dlt{padding:11px 16px;border-radius:11px;background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF;text-decoration:none;font-weight:700;font-size:15px}
+.btn.alt{background:#0C1B33;border:1px solid #2A4A80;color:#8FC2FF}
+.cm label{display:block;font-weight:700;font-size:15px;color:#C9D6EE;margin-bottom:8px}
+.cm select{width:100%;margin-bottom:8px;padding:10px 12px;border-radius:10px;border:1px solid #223;background:#101623;color:#C9D6EE;font:600 15px 'Hanken Grotesk',sans-serif}
+.cm textarea{width:100%;min-height:170px;resize:vertical;border:1px solid rgba(255,255,255,.15);border-radius:12px;background:rgba(6,18,43,.7);color:#F2F6FF;font:400 17px/1.5 'Hanken Grotesk',sans-serif;padding:14px}
+.cm textarea:focus{outline:none;border-color:#006EFF;box-shadow:0 0 0 3px rgba(0,110,255,.25)}
+.saved{min-height:20px;font-size:13px;color:#5CE49A;margin-top:6px}
+.send{appearance:none;border:0;cursor:pointer;padding:14px 24px;border-radius:12px;background:var(--blue);color:#fff;font:700 17px 'Hanken Grotesk',sans-serif;box-shadow:0 8px 30px rgba(0,110,255,.35)}
+.row.hub{grid-template-columns:170px 230px 1fr 320px}
+@media(max-width:1100px){.row,.row.hub{grid-template-columns:1fr;gap:14px}.th video{max-width:360px}}
+</style></head><body>
+<header>
+<h1>Reel 05 · Prof. Nadav Davidovitch <span>Storyboard + every beat</span></h1>
+<p class="sub">Final v3, 9:16, 1080x1920, 30 frames a second. Every beat plays here as real video cut from the final file. Each row carries the on-screen words, the footage, the exact timing and the downloads.</p>
+<div class="tabs"><a href="./">All storyboards</a><a href="particles.html">Particles</a><a href="reel-01.html">Reel 01</a><a href="reel-02.html">Reel 02</a><a href="reel-03.html">Reel 03</a><a href="reel-04.html">Reel 04</a><a href="reel-05.html" class="on">Reel 05</a><a href="reel-06.html">Reel 06</a></div>
+<div class="tops"><a class="dlt" href="../reels/media/LLA-BarIlan-Reel-05-Prof-Nadav-Davidovitch-v3-9x16.mp4" download>&#8595;&nbsp;Final film MP4 · v3</a><a class="dlt" href="m/r/Reel-05-music.m4a" download>&#8595;&nbsp;Music M4A, as in film</a><a class="dlt" href="m/reel-05-EDL.csv" download>&#8595;&nbsp;EDL CSV</a><a class="dlt" href="m/brand/lockup.png" download>&#8595;&nbsp;Logo lockup PNG</a><a class="dlt" href="m/brand/InstrumentSerif-Regular.ttf" download>&#8595;&nbsp;Font · Instrument Serif</a><a class="dlt" href="m/brand/InstrumentSerif-Italic.ttf" download>&#8595;&nbsp;Font · Instrument Serif Italic</a><a class="dlt" href="m/brand/Inter-latin-var.woff2" download>&#8595;&nbsp;Font · Inter</a><a class="dlt" href="m/brand/trustpilot-logo.svg" download>&#8595;&nbsp;Trustpilot logo SVG</a><a class="dlt" href="m/brand/trustpilot-stars.svg" download>&#8595;&nbsp;Trustpilot stars SVG</a></div>
+<div class="legend"><p><b>Comment on any beat.</b> Type in the box next to it, mark it for the editor or for Creative, then press Send my comments. It opens Gmail with every note from every storyboard, addressed to Omri. Notes save in this browser as you type.</p><p style="margin-top:10px"><button class="send" onclick="sendAll()">Send my comments</button></p></div>
+<div class="stats"><div class="chip"><b>5</b>beats</div><div class="chip"><b>0:25.00</b>runtime, 750 frames</div><div class="chip"><b>30 fps</b>1080 x 1920</div><div class="chip"><b>v3</b>final version</div><div class="chip"><b>0</b>stills on this page</div></div>
+</header>
+<main>
+<div class="row">
+ <div class="num"><span class="n">01</span><span class="tc">0:00.00 &middot; 0:04.37</span><span class="tc2">4.37 s &middot; frames 0 to 130</span><span class="pill have">HAVE IT</span><span class="pill cam">PLATE AS USED</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat01.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Prof. Davidovitch on camera · Prof. Nadav Davidovitch</h3><div class="vo"><span class="tag speak">ON SCREEN</span><p class="ln">Faculty, public health</p><p class="ln">Prof. Nadav</p><p class="ln">Davidovitch</p></div><p class="note">Prof. Davidovitch on camera. Footage: Nadav 01 program film. Plate is 1080x880, cropped above the burned-in captions. Plate in 0.00 s, out 4.38 s. Lockup top left on every beat. First frame of the film, no dissolve in.</p></div>
+ <div class="dl"><a class="btn" href="m/r/Reel-05-beat01.mp4" download>&#8595;&nbsp;MP4 · beat as in film</a><a class="btn" href="m/plates/n_a.mp4" download>&#8595;&nbsp;MP4 · clean footage plate, no text</a><a class="btn" href="https://raw.githubusercontent.com/gitteromri-ux/nadav-films-handoff/HEAD/films-v11/video/LLA-BarIlan_Nadav-01_web.mp4" download>&#8595;&nbsp;MP4 · program film, Nadav 01</a></div>
+ <aside class="cm"><label for="c1">Your comment on beat 01</label><select id="f1" aria-label="Who is this for"><option>For the editor</option><option>For Creative</option><option>For both</option></select><textarea id="c1" data-p="Reel 05" data-n="01" data-tc="0:00.00 to 0:04.37" data-t="Prof. Davidovitch on camera · Prof. Nadav Davidovitch" placeholder="Type here. It saves as you type."></textarea><div class="saved" id="v1"></div></aside>
+</div>
+<div class="row">
+ <div class="num"><span class="n">02</span><span class="tc">0:04.37 &middot; 0:08.77</span><span class="tc2">4.40 s &middot; frames 131 to 262</span><span class="pill have">HAVE IT</span><span class="pill cam">PLATE AS USED</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat02.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Prof. Davidovitch on camera</h3><div class="vo"><span class="tag speak">ON SCREEN</span><p class="ln">Director, Health 360, Bar-Ilan University</p><p class="ln">President-elect, Association of Schools of Public Health in the European Region</p></div><p class="note">Prof. Davidovitch on camera. Footage: Nadav 01 program film. Plate is 1080x880, cropped above the burned-in captions. Plate in 0.45 s, out 4.83 s. Lockup top left on every beat. 0.36 s dissolve centred on the cut at 0:04.37.</p></div>
+ <div class="dl"><a class="btn" href="m/r/Reel-05-beat02.mp4" download>&#8595;&nbsp;MP4 · beat as in film</a><a class="btn" href="m/plates/n_b.mp4" download>&#8595;&nbsp;MP4 · clean footage plate, no text</a><a class="btn" href="https://raw.githubusercontent.com/gitteromri-ux/nadav-films-handoff/HEAD/films-v11/video/LLA-BarIlan_Nadav-01_web.mp4" download>&#8595;&nbsp;MP4 · program film, Nadav 01</a></div>
+ <aside class="cm"><label for="c2">Your comment on beat 02</label><select id="f2" aria-label="Who is this for"><option>For the editor</option><option>For Creative</option><option>For both</option></select><textarea id="c2" data-p="Reel 05" data-n="02" data-tc="0:04.37 to 0:08.77" data-t="Prof. Davidovitch on camera" placeholder="Type here. It saves as you type."></textarea><div class="saved" id="v2"></div></aside>
+</div>
+<div class="row">
+ <div class="num"><span class="n">03</span><span class="tc">0:08.77 &middot; 0:15.77</span><span class="tc2">7.00 s &middot; frames 263 to 472</span><span class="pill have">HAVE IT</span><span class="pill ready">RAW 4K LINKED</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat03.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Cells · We teach you to turn findings about</h3><div class="vo"><span class="tag speak">ON SCREEN</span><p class="ln">We teach you to turn</p><p class="ln">findings about</p><p class="ln">thousands of people</p><p class="ln">into a useful plan</p><p class="ln">for one.</p><p class="ln">Prof. Nadav Davidovitch</p><p class="ln">Director, Health 360, Bar-Ilan University</p></div><p class="note">Cells. Footage: Particles cells shot, LLA library. Raw 3840x2160, cropped 1216x2160 at x 1500, from 0.50 s. Plate in 0.45 s, out 7.46 s. Lockup top left on every beat. 0.36 s dissolve centred on the cut at 0:08.77.</p></div>
+ <div class="dl"><a class="btn" href="m/r/Reel-05-beat03.mp4" download>&#8595;&nbsp;MP4 · beat as in film</a><a class="btn" href="m/plates/cells.mp4" download>&#8595;&nbsp;MP4 · clean footage plate, no text</a><a class="btn" href="https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/download/assets/a137.mp4" download>&#8595;&nbsp;MP4 · raw 4K cells</a></div>
+ <aside class="cm"><label for="c3">Your comment on beat 03</label><select id="f3" aria-label="Who is this for"><option>For the editor</option><option>For Creative</option><option>For both</option></select><textarea id="c3" data-p="Reel 05" data-n="03" data-tc="0:08.77 to 0:15.77" data-t="Cells · We teach you to turn findings about" placeholder="Type here. It saves as you type."></textarea><div class="saved" id="v3"></div></aside>
+</div>
+<div class="row">
+ <div class="num"><span class="n">04</span><span class="tc">0:15.77 &middot; 0:19.27</span><span class="tc2">3.50 s &middot; frames 473 to 577</span><span class="pill have">HAVE IT</span><span class="pill cam">PLATE AS USED</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat04.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>Live class grid · Taught live online.</h3><div class="vo"><span class="tag speak">ON SCREEN</span><p class="ln">Taught live online.</p><p class="ln">Six courses. Thirty live sessions.</p></div><p class="note">Live class grid. Footage: Nadav 01 program film. Plate is 1080x608, shown in a window. Plate in 0.45 s, out 3.96 s. Lockup top left on every beat. 0.36 s dissolve centred on the cut at 0:15.77.</p></div>
+ <div class="dl"><a class="btn" href="m/r/Reel-05-beat04.mp4" download>&#8595;&nbsp;MP4 · beat as in film</a><a class="btn" href="m/plates/class_n.mp4" download>&#8595;&nbsp;MP4 · clean footage plate, no text</a><a class="btn" href="https://raw.githubusercontent.com/gitteromri-ux/nadav-films-handoff/HEAD/films-v11/video/LLA-BarIlan_Nadav-01_web.mp4" download>&#8595;&nbsp;MP4 · program film, Nadav 01</a></div>
+ <aside class="cm"><label for="c4">Your comment on beat 04</label><select id="f4" aria-label="Who is this for"><option>For the editor</option><option>For Creative</option><option>For both</option></select><textarea id="c4" data-p="Reel 05" data-n="04" data-tc="0:15.77 to 0:19.27" data-t="Live class grid · Taught live online." placeholder="Type here. It saves as you type."></textarea><div class="saved" id="v4"></div></aside>
+</div>
+<div class="row">
+ <div class="num"><span class="n">05</span><span class="tc">0:19.27 &middot; 0:25.00</span><span class="tc2">5.73 s &middot; frames 578 to 749</span><span class="pill have">HAVE IT</span><span class="pill ready">RAW 4K LINKED</span></div>
+ <div class="th"><video src="m/r/Reel-05-beat05.mp4" muted loop playsinline controls preload="metadata"></video></div>
+ <div class="meta"><h3>End card · call to action</h3><div class="vo"><span class="tag speak">ON SCREEN</span><p class="ln">Become a</p><p class="ln">longevity advisor.</p><p class="ln">Professional certificate in longevity. Live online with Bar-Ilan University.</p><p class="ln">Trustpilot logo and stars</p><p class="ln">Rated 4.6 out of 5, 600+ reviews</p><p class="ln">Button: Request the program guide</p></div><p class="note">Cells footage behind the end card. Footage: Particles cells shot, LLA library. Raw 3840x2160, cropped 1216x2160 at x 1500, from 0.50 s. Plate in 0.45 s, out 6.17 s. Lockup top left on every beat. 0.36 s dissolve centred on the cut at 0:19.27.</p></div>
+ <div class="dl"><a class="btn" href="m/r/Reel-05-beat05.mp4" download>&#8595;&nbsp;MP4 · beat as in film</a><a class="btn" href="m/plates/cells.mp4" download>&#8595;&nbsp;MP4 · clean footage plate, no text</a><a class="btn" href="https://github.com/gitteromri-ux/lla-blueprint-december-handover/releases/download/assets/a137.mp4" download>&#8595;&nbsp;MP4 · raw 4K cells</a></div>
+ <aside class="cm"><label for="c5">Your comment on beat 05</label><select id="f5" aria-label="Who is this for"><option>For the editor</option><option>For Creative</option><option>For both</option></select><textarea id="c5" data-p="Reel 05" data-n="05" data-tc="0:19.27 to 0:25.00" data-t="End card · call to action" placeholder="Type here. It saves as you type."></textarea><div class="saved" id="v5"></div></aside>
+</div>
+</main>
+<footer><button class="send" onclick="sendAll()">Send my comments</button><p style="margin-top:18px">Longevity Life Academy · editor handover · beats cut 1:1 from the delivered files · Gita Agency</p></footer>
+<script>
+const TO='gitter.omri@gita-agency.com',K='ehc:';
+document.querySelectorAll('.cm textarea').forEach(t=>{const key=K+t.dataset.p+':'+t.dataset.n,sel=document.getElementById('f'+(+t.dataset.n)),sv=document.getElementById('v'+(+t.dataset.n));
+ try{const o=JSON.parse(localStorage.getItem(key)||'null');if(o){t.value=o.text||'';if(sel&&o.who)sel.value=o.who;}}catch(e){}
+ const save=()=>{try{if(t.value.trim())localStorage.setItem(key,JSON.stringify({p:t.dataset.p,n:t.dataset.n,tc:t.dataset.tc,t:t.dataset.t,who:sel?sel.value:'',text:t.value}));else localStorage.removeItem(key);sv.textContent=t.value.trim()?'Saved':'';}catch(e){sv.textContent='Could not save in this browser';}};
+ t.addEventListener('input',save);if(sel)sel.addEventListener('change',save);});
+function sendAll(){const a=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.indexOf(K)===0){try{const o=JSON.parse(localStorage.getItem(k));if(o&&o.text&&o.text.trim())a.push(o);}catch(e){}}}
+ if(!a.length){alert('No comments yet. Type into a box next to a beat first.');return;}
+ a.sort((x,y)=>(x.p+x.n).localeCompare(y.p+y.n));
+ const body=a.map(o=>o.p+', beat '+o.n+', '+o.tc+', '+o.t+' ['+o.who+']:\n'+o.text.trim()).join('\n\n')+'\n\n'+location.href;
+ navigator.clipboard&&navigator.clipboard.writeText(body).catch(()=>{});
+ location.href='mailto:'+TO+'?subject='+encodeURIComponent('Reels storyboards, my comments')+'&body='+encodeURIComponent(body);}
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{});}else v.pause();}),{threshold:.35});document.querySelectorAll('.th video').forEach(v=>io.observe(v));}
+</script>
+</body></html>
